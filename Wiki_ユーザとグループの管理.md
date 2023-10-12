@@ -82,3 +82,12 @@ CREATE_MAIL_SPOOL=yes // メールスプールを作成するか否かの設定
 ### グループの削除(オプションなし)
 + `$ sudo groupdel {group}`
 
+#### グループ一覧の確認
++ `$ sudo cat /etc/group`
++ フォーマット: `{userename}:{dammy_password}:{group_id}:{サブグループとして所属しているユーザー(複数の場合カンマ[,]区切り)`
+
+## ユーザーをsudoグループに追加する
++ root権限を与える
++ `$ sudo visudo` viで特定の設定ファイルを変更
+
+
