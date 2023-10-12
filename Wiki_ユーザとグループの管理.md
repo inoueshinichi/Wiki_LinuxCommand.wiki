@@ -31,3 +31,5 @@ CREATE_MAIL_SPOOL=yes // メールスプールを作成するか否かの設定
 | `-G {group1 [,group2,...]}` | カンマ区切りでユーザーの所属するグループを指定する. |
 | `-m [-k {skelton}]` | ホームディレクトリが存在しない場合、作成する。-kオプションを同時指定すると{skelton_dir}がひな形となる。指定しない場合、`/etc/skl/`以下のファイル・ディレクトリがコピーされる. |
 
++ 基本: `$ sudo useradd -m -d {home_dir} -G {group1},{group2},...,{groupN} {user}`
+
