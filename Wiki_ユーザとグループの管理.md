@@ -17,10 +17,12 @@ SKEL=/etc/skel // skeltonファイルのある場所
 CREATE_MAIL_SPOOL=yes // メールスプールを作成するか否かの設定
 ```
 
-## ユーザーの追加
+## ユーザー
+
+### ユーザーの追加
 + `$ useradd [Option] {user}`
 
-### useraddコマンドのオプション
+#### useraddコマンドのオプション
 | オプション | 説明 |
 | :-- | :-- |
 | `-C {comment}` | コメント |
@@ -37,7 +39,7 @@ CREATE_MAIL_SPOOL=yes // メールスプールを作成するか否かの設定
 
 + 基本: `$ sudo useradd -m -d {home_dir} -p {password} -G {group1},{group2},...,{groupN} {user}`
 
-## ユーザーの削除
+### ユーザーの削除
 + `$ userdel [-r] {user}`
 + オプションは`-r`のみ. ユーザー削除時にホームディレクトリも削除
 
@@ -46,15 +48,37 @@ CREATE_MAIL_SPOOL=yes // メールスプールを作成するか否かの設定
 + /etc/shadow
 + /etc/group
 
-## ユーザーパスワードの指定
+### ユーザーパスワードの指定
 + `$ sudo passwd {user}`
 
-### ユーザー一覧を確認
+#### ユーザー一覧を確認
 + `$ sudo cat /etc/passwd`
 + フォーマット: `{username}:X:{user_id}:{group_id}:{comment}:{home_dir}:{login_shell}`
 
-### ハッシュ暗号化されたパスワード一覧を確認
+#### ハッシュ暗号化されたパスワード一覧を確認
 + `$ sudo cat /etc/shadow`
 + フォーマット: `{username}:{hashed_password}:{最終パスワード更新日}:{パスワード変更可能日数}:{パスワード有効期限}:{何日前からパスワード変更通知を送るか}:{有効期限経過後にパスワードを変更しなかった場合に、アカウントが使用不可になるまでの日数}:{アカウント有効期限}:{予約フィールド}`
 
-## 
+#### ユーザー情報(UIDとGID)を確認
++ `$ sudo id -a {user}`
+
+### ユーザーにグループを追加する
++ 一括追加 `$ sudo usermod -aG {group1}[,{group2},...{groupN}] {user}`
++ 逐次追加 `$ sudo gpasswd -a {user} {group}`
+
+## グループ
+
+### グループの追加
++ `$ sudo groupadd [-g {GID}] [-o] {group}`
++ `-g` GIDを指定する
++ `-o` GIDの重複を許可する
+
+### グループ情報の変更
++ `$ sudo groupmod [-g {GID} [-o]] [-n {group_rename}] {group}`
++ `-g` GIDを変更
++ `-o` GIDの重複を許可
++ `-n {group_rename}` グループ名を{group_rename}に変更
+
+### グループの削除(オプションなし)
++ `$ sudo groupdel {group}`
+
