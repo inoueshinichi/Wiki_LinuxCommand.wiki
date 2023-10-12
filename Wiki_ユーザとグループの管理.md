@@ -37,6 +37,14 @@ CREATE_MAIL_SPOOL=yes // メールスプールを作成するか否かの設定
 
 + 基本: `$ sudo useradd -m -d {home_dir} -p {password} -G {group1},{group2},...,{groupN} {user}`
 
+## ユーザーの削除
++ `$ userdel [-r] {user}`
++ オプションは`-r`のみ. ユーザー削除時にホームディレクトリも削除
+
+下記3つの設定ファイルから指定ユーザーに該当する行を削除する</br>
++ /etc/passwd
++ /etc/shadow
++ /etc/group
 
 ## ユーザーパスワードの指定
 + `$ sudo passwd {user}`
@@ -49,3 +57,4 @@ CREATE_MAIL_SPOOL=yes // メールスプールを作成するか否かの設定
 + `$ sudo cat /etc/shadow`
 + フォーマット: `{username}:{hashed_password}:{最終パスワード更新日}:{パスワード変更可能日数}:{パスワード有効期限}:{何日前からパスワード変更通知を送るか}:{有効期限経過後にパスワードを変更しなかった場合に、アカウントが使用不可になるまでの日数}:{アカウント有効期限}:{予約フィールド}`
 
+## 
