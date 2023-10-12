@@ -30,6 +30,10 @@ CREATE_MAIL_SPOOL=yes // メールスプールを作成するか否かの設定
 | `-g {initial_group}` | グループ名orグループIDでユーザーの所属するグループを指定する. |
 | `-G {group1 [,group2,...]}` | カンマ区切りでユーザーの所属するグループを指定する. |
 | `-m [-k {skelton}]` | ホームディレクトリが存在しない場合、作成する。-kオプションを同時指定すると{skelton_dir}がひな形となる。指定しない場合、`/etc/skl/`以下のファイル・ディレクトリがコピーされる. |
+| `-O` | 重複したUIDでユーザーを作成できる |
+| `-p {password}` | パスワードを指定(cryptoでハッシュ化される) |
+| `-s {shell}` | ログインシェルを指定 |
+| `-u {UID}` | UIDを指定 |
 
-+ 基本: `$ sudo useradd -m -d {home_dir} -G {group1},{group2},...,{groupN} {user}`
++ 基本: `$ sudo useradd -m -d {home_dir} -p {password} -G {group1},{group2},...,{groupN} {user}`
 
