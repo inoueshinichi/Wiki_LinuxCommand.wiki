@@ -6,7 +6,7 @@
 + `$ date`
 
 ### タイムゾーンの変更
-+ `# sudo timedatectl set-timezone Asia/Tokyo`
++ `$ sudo timedatectl set-timezone Asia/Tokyo`
 
 ## ロケール
 
