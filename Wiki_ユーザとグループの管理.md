@@ -37,3 +37,15 @@ CREATE_MAIL_SPOOL=yes // メールスプールを作成するか否かの設定
 
 + 基本: `$ sudo useradd -m -d {home_dir} -p {password} -G {group1},{group2},...,{groupN} {user}`
 
+
+## ユーザーパスワードの指定
++ `$ sudo passwd {user}`
+
+### ユーザー一覧を確認
++ `$ sudo cat /etc/passwd`
++ フォーマット: `{username}:X:{user_id}:{group_id}:{comment}:{home_dir}:{login_shell}`
+
+### ハッシュ暗号化されたパスワード一覧を確認
++ `$ sudo cat /etc/shadow`
++ フォーマット: `{username}:{hashed_password}:{最終パスワード更新日}:{パスワード変更可能日数}:{パスワード有効期限}:{何日前からパスワード変更通知を送るか}:{有効期限経過後にパスワードを変更しなかった場合に、アカウントが使用不可になるまでの日数}:{アカウント有効期限}:{予約フィールド}`
+
