@@ -1,8 +1,16 @@
 # curlコマンドの基本
 + HTTPクライアントをCLIで実行できる
 
-## 基本
+## 基本 : リクエストヘッダ, レスポンスヘッダ, レスポンスボディ
 + `$ curl -v https://www.google.co.jp`
+
+## レスポンスヘッダのみ
++ `$ curl -I {Host}`
+
+## レスポンスのヘッダとボディ(payload)
++ `$ curl -I {Host}`
+
+## 
 
 ## メソッド指定
 + `$ curl -X PUT {URL}`
