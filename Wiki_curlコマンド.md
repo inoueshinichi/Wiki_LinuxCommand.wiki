@@ -27,12 +27,14 @@
 ## 進捗状況やエラーを出力しない(Verposeの逆)
 + `$ curl [-s|--silent] {Host}`
 
+## 進捗状況はいらないけどエラーは出力したい
++ `$ curl -sS {Host}`
+
 ## SSL接続で証明書の提示をスキップ
 + `$ curl -k {Host}`
 
 ## リクエストヘッダにCookieを設定
-+ `$ curl -b '{Key1}={Value1}; {Key2}={
-Value2}' {Host}`
++ `$ curl -b '{Key1}={Value1}; {Key2}={Value2}' {Host}`
 + `$ curl -b Cookie.txt {Host}`
 
 ## レスポンスヘッダのCookieを保存
