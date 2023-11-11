@@ -10,6 +10,9 @@
 ## レスポンスのヘッダとボディ(payload)
 + `$ curl -i {HOST}`
 
+## リクエストヘッダにCookieを設定
++ `$ curl {option} -b '{key1}={value1}; {key2}={value2}' {HOST}`
+
 ## ファイル出力
 
 ### ファイル名の指定
@@ -36,17 +39,5 @@ $ curl -X POST \
 
 ### レスポンスボディ(JSON形式データ}を加工して標準出力
 + `$ curl -sS {HOST} | jq .`
-
-## ResponseHeader+ResponseBodyの表示
-+ `$ curl -i {URL}`
-
-## ResponseHeaderのみ表示
-+ `$ curl -I {URL}`
-
-## RequestHeader+ResponseHeader+ResponseBodyの表示
-+ `$ curl -v {URL}`
-
-## RequestHeaderにCookieを設定
-+ `$ curl -b '{key1}={value1}; {key2}={value2}' {URL}`
 
 
