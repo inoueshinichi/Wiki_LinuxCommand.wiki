@@ -8,7 +8,7 @@
 + `$ curl -I {Host}`
 
 ## レスポンスのヘッダとボディ(payload)
-+ `$ curl -I {Host}`
++ `$ curl -i {Host}`
 
 ## ファイル出力
 + `$ curl {option} {Host} -o {File}`
