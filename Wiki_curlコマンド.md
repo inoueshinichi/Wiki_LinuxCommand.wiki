@@ -2,16 +2,16 @@
 + HTTPクライアントをCLIで実行できる
 
 ## リクエストヘッダ, レスポンスヘッダ, レスポンスボディ
-+ `$ curl -v {Host}`
++ `$ curl -v {HOST}`
 
 ## レスポンスヘッダのみ
-+ `$ curl -I {Host}`
++ `$ curl -I {HOST}`
 
 ## レスポンスのヘッダとボディ(payload)
-+ `$ curl -i {Host}`
++ `$ curl -i {HOST}`
 
 ## ファイル出力
-+ `$ curl {option} {Host} -o {File}`
++ `$ curl {option} {HOST} -o {FILE}`
 
 ## メソッド指定
 + `$ curl -X PUT {URL}`
