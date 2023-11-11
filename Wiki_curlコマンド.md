@@ -7,7 +7,7 @@
 
 
 ## リクエストヘッダ, レスポンスヘッダ, レスポンスボディ(Verpose)
-+ `$ curl -v {Host}`
++ `$ curl [-v|--verpose] {Host}`
 
 ## レスポンスヘッダのみ
 + `$ curl -I {Host}`
@@ -24,8 +24,8 @@
 ## リダイレクトを有効にする
 + `$ curl -L {Host}`
 
-## 余計な出力を省く(Verposeの逆)
-+ `$ curl -s {Host}`
+## 進捗状況やエラーを出力しない(Verposeの逆)
++ `$ curl [-s|--silent] {Host}`
 
 ## SSL接続で証明書の提示をスキップ
 + `$ curl -k {Host}`
