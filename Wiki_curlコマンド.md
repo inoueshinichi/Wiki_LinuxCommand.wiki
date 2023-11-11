@@ -27,14 +27,16 @@
 ## 余計な出力を省く(Verposeの逆)
 + `$ curl -s {Host}`
 
-
-
 ## SSL接続で証明書の提示をスキップ
 + `$ curl -k {Host}`
 
 ## リクエストヘッダにCookieを設定
-+ `$ curl {option} -b '{Key1}={Value1}; {Key2}={
++ `$ curl -b '{Key1}={Value1}; {Key2}={
 Value2}' {Host}`
++ `$ curl -b Cookie.txt {Host}`
+
+## レスポンスヘッダのCookieを保存
++ `$ curl -c Cookie.txt {Host}`
 
 ## プロキシー経由でアクセス
 + `$ curl -x {ProxyHost}:{Port} --proxy-user {User}:{Password} {Target_Host}`
