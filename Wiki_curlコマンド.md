@@ -2,7 +2,11 @@
 + HTTPクライアントをCLIで実行できる
 + `$ curl {option} {HOST}`
 
-## リクエストヘッダ, レスポンスヘッダ, レスポンスボディ
+## 参考
++ https://qiita.com/ryuichi1208/items/e4e1b27ff7d54a66dcd9
+
+
+## リクエストヘッダ, レスポンスヘッダ, レスポンスボディ(Verpose)
 + `$ curl -v {Host}`
 
 ## レスポンスヘッダのみ
@@ -11,11 +15,19 @@
 ## レスポンスのヘッダとボディ(payload)
 + `$ curl -i {Host}`
 
+## 終了ステータスのみを表示
++ `$ curl -s {Host} -o /dev/null -w '%{http_code}\n'`
+
 ## プログレスバーで進捗を表示
 + `$ curl -# {Host}`
 
 ## リダイレクトを有効にする
 + `$ curl -L {Host}`
+
+## 余計な出力を省く(Verposeの逆)
++ `$ curl -s {Host}`
+
+
 
 ## SSL接続で証明書の提示をスキップ
 + `$ curl -k {Host}`
@@ -32,8 +44,9 @@ Value2}' {Host}`
 ### ファイル名の指定
 + `$ curl {option} {Host} -o {File}`
 
-### リクエスト先のパスの末尾名でファイル保存
-+ `$ curl {option} {Host} -O`
+### リクエスト先のパスの末尾名でダウンロード
++ `$ curl -O {Host}`
++ `# curl -O {Host1} -O {Host2}`
 
 ## メソッド指定
 + `$ curl -X PUT {Host}`
