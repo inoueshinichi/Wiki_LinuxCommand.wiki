@@ -11,7 +11,12 @@
 + `$ curl -i {HOST}`
 
 ## ファイル出力
+
+### ファイル名の指定
 + `$ curl {option} {HOST} -o {FILE}`
+
+### リクエスト先のパスの末尾名でファイル保存
++ `$ curl {option} {HOST} -O`
 
 ## メソッド指定
 + `$ curl -X PUT {URL}`
