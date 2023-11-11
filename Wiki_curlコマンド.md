@@ -24,13 +24,18 @@
 ## POSTフォーム送信
 + `$ curl -X POST -d {param1}={xxx} -d {param2}={yyy} {URL}`
 
-## JSON形式のリクエスト(リクエストボディにJSONデータを含める)
+## JSON形式
+
+### リクエスト(リクエストボディにJSONデータを含める)
 ```
 $ curl -X POST \
 -H 'Content-Type:application/json' \
 -d '{"<param1>": "xxx", "<param2>": "yyy"}' \
 {URL}
 ```
+
+### レスポンスボディ(JSON形式データ}を加工して標準出力
++ `$ curl -sS {HOST} | jq .`
 
 ## ResponseHeader+ResponseBodyの表示
 + `$ curl -i {URL}`
