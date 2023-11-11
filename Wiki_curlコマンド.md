@@ -4,6 +4,7 @@
 
 ## 参考
 + https://qiita.com/ryuichi1208/items/e4e1b27ff7d54a66dcd9
++ https://qiita.com/takayukioda/items/edf371b3566bea64d046
 
 
 ## リクエストヘッダ, レスポンスヘッダ, レスポンスボディ(Verpose)
@@ -14,6 +15,9 @@
 
 ## レスポンスのヘッダとボディ(payload)
 + `$ curl -i {Host}`
+
+## リクエストヘッダの付与
++ `$ curl -H "{Header}" {Host}`
 
 ## 終了ステータスのみを表示
 + `$ curl -s {Host} -o /dev/null -w '%{http_code}\n'`
