@@ -59,11 +59,14 @@
 ## メソッド指定
 + `$ curl -X [POST|PUT|DELETE|OPTIONS|HEADER] {Host}`
 
-## POSTによるWebFormの送信(Content-Type: application/x-www-form-urlencoded)
+## POSTによるWebFormの送信(application/x-www-form-urlencoded)
 + `$ curl -X POST --data-urlencode --data[-d] {Param1}={xxx} --data[-d] {Param2}={yyy}` {Host}
 
-## POSTによるFileの送信(Content-Type: multipart/form-data)
+## POSTによるFileの送信(multipart/form-data)
 + `$ curl -X POST -F {file_name}=@/your/path/to/file {Host}`
+
+## POSTによるFile&文字列の送信(multipart/form-data)
++ `$ curl -X POST -F {class_name}="text" -F {file_name}=@/your/path/to/file {Host}`
 
 ## JSON形式
 
