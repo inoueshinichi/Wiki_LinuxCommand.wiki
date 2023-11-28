@@ -60,7 +60,7 @@
 + `$ curl -X [POST|PUT|DELETE|OPTIONS|HEADER] {Host}`
 
 ## POSTによるWebFormの送信(application/x-www-form-urlencoded)
-+ `$ curl -X POST --data-urlencode --data[-d] {Param1}={xxx} --data[-d] {Param2}={yyy}` {Host}
++ `$ curl -X POST --data-urlencode --data[-d] {Param1}={xxx} --data[-d] {Param2}={yyy} {Host}`
 
 ## POSTによるFileの送信(multipart/form-data)
 + `$ curl -X POST -F {file_name}=@/your/path/to/file {Host}`
@@ -70,11 +70,19 @@
 
 ## JSON形式
 
-### リクエスト(リクエストボディにJSONデータを含める)
+### コマンドラインにJSON文字列を埋め込む方式
 ```
 $ curl -X POST \
 -H 'Content-Type:application/json' \
--d '{"<param1>": "xxx", "<param2>": "yyy"}' \
+-d '{ "<param1>": "xxx", "<param2>": "yyy" }' \
+{Host}
+```
+
+### JSON文字列をファイルとして管理して指定する方式
+```
+$ curl -X POST \
+-H 'Content-Type:application/json' \
+-d '@your/path/to/send.json' \
 {Host}
 ```
 
