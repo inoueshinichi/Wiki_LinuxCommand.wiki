@@ -74,15 +74,17 @@
 ### コマンドラインにXML文字列を埋め込む方式
 ```
 & curl -X POST \
--H 'Content-Type:application/xml' \
--d '<person><name>井上真一</name><age>33</age></person>' \
+-H 'Accept: application/xml' \
+-H 'Content-Type: application/xml' \
+-d '<person><name>太郎</name><age>17</age></person>' \
 {Host}
 ```
 
 ### XML文字列をファイルとして管理して指定する方式
 ```
 & curl -X POST \
--H 'Content-Type:application/xml' \
+-H 'Accept: application/xml' \
+-H 'Content-Type: application/xml' \
 -d '@your/path/to/send.xml' \
 {Host}
 ```
@@ -93,7 +95,7 @@
 ```
 $ curl -X POST \
 -H 'Accept: application/json' \
--H 'Content-Type:application/json' \
+-H 'Content-Type: application/json' \
 -d '{ "<param1>": "xxx", "<param2>": "yyy" }' \
 {Host}
 ```
@@ -101,7 +103,8 @@ $ curl -X POST \
 ### JSON文字列をファイルとして管理して指定する方式
 ```
 $ curl -X POST \
--H 'Content-Type:application/json' \
+-H 'Accept: application/json' \
+-H 'Content-Type: application/json' \
 -d '@your/path/to/send.json' \
 {Host}
 ```
