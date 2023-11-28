@@ -75,7 +75,7 @@
 ```
 & curl -X POST \
 -H 'Content-Type:application/xml' \
--d '<person><name>太郎</name></person>' \
+-d '<person><name>井上真一</name><age>33</age></person>' \
 {Host}
 ```
 
