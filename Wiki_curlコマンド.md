@@ -57,7 +57,7 @@
 + `# curl -O {Host1} -O {Host2}`
 
 ## メソッド指定
-+ `$ curl -X PUT {Host}`
++ `$ curl -X [POST|PUT|DELETE|OPTIONS|HEADER] {Host}`
 
 ## POSTフォーム送信
 + `$ curl -X POST -d {Param1}={xxx} -d {Param2}={yyy} {Host}`
