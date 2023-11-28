@@ -92,6 +92,7 @@
 ### コマンドラインにJSON文字列を埋め込む方式
 ```
 $ curl -X POST \
+-H 'Accept: application/json' \
 -H 'Content-Type:application/json' \
 -d '{ "<param1>": "xxx", "<param2>": "yyy" }' \
 {Host}
