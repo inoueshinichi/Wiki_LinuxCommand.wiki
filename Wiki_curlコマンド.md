@@ -5,6 +5,7 @@
 ## 参考
 + https://qiita.com/ryuichi1208/items/e4e1b27ff7d54a66dcd9
 + https://qiita.com/takayukioda/items/edf371b3566bea64d046
++ https://weblabo.oscasierra.net/curl-post/
 
 
 ## リクエストヘッダ, レスポンスヘッダ, レスポンスボディ(Verpose)
@@ -60,13 +61,31 @@
 + `$ curl -X [POST|PUT|DELETE|OPTIONS|HEADER] {Host}`
 
 ## POSTによるWebFormの送信(application/x-www-form-urlencoded)
-+ `$ curl -X POST --data-urlencode --data[-d] {Param1}={xxx} --data[-d] {Param2}={yyy} {Host}`
++ `$ curl -X POST --data-urlencode --data[-d] '{Param1}={xxx}' --data[-d] '{Param2}={yyy}' {Host}`
 
 ## POSTによるFileの送信(multipart/form-data)
 + `$ curl -X POST -F {file_name}=@/your/path/to/file {Host}`
 
 ## POSTによるFile&文字列の送信(multipart/form-data)
 + `$ curl -X POST -F {class_name}="text" -F {file_name}=@/your/path/to/file {Host}`
+
+## XML形式
+
+### コマンドラインにXML文字列を埋め込む方式
+```
+& curl -X POST \
+-H 'Content-Type:application/xml' \
+-d '<person><name>太郎</name></person>' \
+{Host}
+```
+
+### XML文字列をファイルとして管理して指定する方式
+```
+& curl -X POST \
+-H 'Content-Type:application/xml' \
+-d '@your/path/to/send.xml' \
+{Host}
+```
 
 ## JSON形式
 
