@@ -20,7 +20,7 @@
 + {ユーザ名}@{ホスト名(Domain or IP)}/your/path/to
 
 ```
-$ scp -P 2022 -r my/host/path/to/dir inoueshinichi@{ホスト名}/your/remote/host/path/to
+$ scp -P 2022 -r my/host/path/to/dir inoueshinichi@{ホスト名}:/your/remote/host/path/to
 ```
 
 
