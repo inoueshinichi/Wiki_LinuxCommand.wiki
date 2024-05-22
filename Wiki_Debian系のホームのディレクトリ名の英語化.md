@@ -6,6 +6,6 @@
 
 ## 簡易コマンド
 + `sudo apt install xdg-user-dirs-gtk`
-+ `LANGC xdg-user-dirs-gtk-update`
++ `LANG=C xdg-user-dirs-gtk-update`
 
 ## 設定ファイルを含めたコマンド
