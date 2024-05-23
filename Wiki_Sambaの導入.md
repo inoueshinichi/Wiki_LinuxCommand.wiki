@@ -16,12 +16,31 @@
 # Samba share configuration
 [RaspberryPiShare]
   commment = Raspberry PI Share Folder
-  path = your/path/tp/SmmbaSare
+  path = your/path/to/SambaSare
+  public = yes
   browseable = yes
   writable = yes
-  read only = noo
-  aguest= = 0777  p
-  directory mask =op 777  
+  read only = no
+  guest ok = yes # パスワードなし
+  guest only = yes
+  directory mask = 0777  
   ocreate_amsk = 07777
   force user = root
+# avairable = yes
+# valid users = {user1} {user2} ...
+
 ```
+
+## 共有フォルダSambaShareの接続時にパスワードを要求する設定
++ `sudo smbpasswd`
+
+## Sambaでアクセスできるユーザーを別に作成してIDとパスワードを割り振る
++ `sudo smbpasswd -a {new_user}`
+
+## smb.confファイルの正当性チェック
++ `testparm`
+
+## Sambaサービスの再起動
++ `sudo systemctl restart smbd`
++ `sudo systemctl status smbd`
+
