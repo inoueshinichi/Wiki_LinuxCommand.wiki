@@ -2,6 +2,7 @@
 
 ## 参考
 + https://raspida.com/rpi-samba-build/
++ https://qiita.com/leomaro7/items/186ed1f9495233e2c6b9
 
 ## Sambaのインストール
 + `sudo apt install samba`
