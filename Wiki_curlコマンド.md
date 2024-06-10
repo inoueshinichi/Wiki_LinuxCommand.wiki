@@ -7,6 +7,18 @@
 + https://qiita.com/takayukioda/items/edf371b3566bea64d046
 + https://weblabo.oscasierra.net/curl-post/
 
+```
+# wgetはデフォルトでファイルに保存する
+# `- O -`: ダウンロードしたファイルを標準出力に吐くオプション
+$ wget {URL} - O - | tar xvf - -C /your/path/to/dir
+```
+
+# curlはデフォルトで標準出力に吐く
+# tar xvfの`-`オプションは, 標準入力から受け取るオプション
+# tar xvfの`-C`オプションは, 解凍先ディレクトリを指定するオプション
+$ curl {URL} | tar xvf - -C /your/path/to/dir
+"""
+
 
 ## リクエストヘッダ, レスポンスヘッダ, レスポンスボディ(Verpose)
 + `$ curl [-v|--verpose] {Host}`
